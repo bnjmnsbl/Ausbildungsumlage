@@ -1058,7 +1058,7 @@
                 Teilzeit: bis 10&thinsp;Std./Woche
                 <span class="factor-badge">Faktor 0,25</span>
               </label>
-              <div class="field__hint">Wochenarbeitszeit <strong>nicht mehr als 10 Stunden</strong>. Nur svB — keine
+              <div class="field__hint">Wochenarbeitszeit <strong>nicht mehr als 10 Stunden</strong>. Nur svB – keine
                 Minijobs.</div>
               <input class="field__input" type="number" id="tz10" name="tz10" min="0" step="1" inputmode="numeric"
                 placeholder="z. B. 2" required>
@@ -1109,7 +1109,8 @@
             <div class="field f--full">
               <label class="field__label" for="lohn">Arbeitnehmerbruttolohnsumme des Vorjahres (€)</label>
               <div class="field__hint">
-                Gesamtsumme der lohnsteuerpflichtigen Bruttoarbeitslöhne aller Beschäftigten im abgelaufenen
+                Erfassen Sie die Gesamtsumme der lohnsteuerpflichtigen Bruttoarbeitslöhne aller Beschäftigten im
+                abgelaufenen
                 Kalenderjahr. Die Abgabe wird als Prozentsatz dieser Summe berechnet.
               </div>
               <input class="field__input" type="number" id="lohn" name="lohn" min="0" step="0.01" inputmode="decimal"
@@ -1128,7 +1129,7 @@
                   </ul>
                   <strong>Nicht mitrechnen:</strong>
                   <ul>
-                    <li class="no">Ausbildungsvergütungen — Auszubildende sind selbst Gegenstand der Förderung</li>
+                    <li class="no">Ausbildungsvergütungen – Auszubildende sind selbst Gegenstand der Förderung</li>
                     <li class="no">Lohnersatzleistungen (Krankengeld, Mutterschaftsgeld u. a.)</li>
                     <li class="no">Steuerfreie Aufwandsentschädigungen, Reisekostenerstattungen</li>
                     <li class="no">Lohnzahlungen an Minijobber:innen</li>
@@ -1147,16 +1148,14 @@
         <!-- SCHRITT 03: AUSBILDUNGSDATEN -->
         <div class="form-section">
           <div class="section-head">
-            <span class="section-head__step">Schritt 03</span>
-            <h2 class="section-head__title">Ausbildungsdaten</h2>
-            <span class="section-head__sub">Nach BBiG / HwO</span>
+            <h2 class="section-head__title">3. Ausbildungsdaten</h2>
           </div>
 
           <div class="form-grid">
             <div class="field f--full">
               <label class="field__label" for="azubis">Anzahl Auszubildende zum Stichtag</label>
               <div class="field__hint">
-                Personen in einem aktiven betrieblichen Ausbildungsverhältnis nach BBiG oder HwO —
+                Personen in einem aktiven betrieblichen Ausbildungsverhältnis nach BBiG oder HwO,
                 über alle Ausbildungsjahre hinweg.
               </div>
               <input class="field__input" type="number" id="azubis" name="azubis" min="0" step="1" inputmode="numeric"
@@ -1181,8 +1180,7 @@
                   </ul>
                   <strong>Hinweis:</strong>
                   <ul>
-                    <li class="note">Stichtag ist der 31.&thinsp;12. des Vorjahres. Wer am 30.&thinsp;12. den Vertrag
-                      unterschreibt, zählt mit.</li>
+                    <li class="note">Stichtag ist der 31.&thinsp;12. des Vorjahres.</li>
                   </ul>
                 </div>
               </details>
@@ -1238,9 +1236,8 @@
                 <span class="fee-band__val" id="fb-max">—</span>
               </div>
               <p class="fee-band__note">
-                Die endgültigen Prozentsätze werden jährlich per Rechtsverordnung des Senats festgelegt
-                (gesetzlicher Mindestfinanzbedarf: 75 Mio.&thinsp;€ pro Jahr).
-                Die hier angegebenen Werte basieren auf vorläufigen statistischen Annahmen.
+                Die endgültigen Prozentsätze werden jährlich per Rechtsverordnung des Senats festgelegt.
+                Die hier angegebenen Werte basieren auf vorläufigen Annahmen.
               </p>
             </div>
           </div>
@@ -1269,7 +1266,7 @@
         <div>
           <h3>Datenschutz</h3>
           <p>Ihre Eingaben werden ausschließlich lokal in Ihrem Browser verarbeitet.
-            Es findet keine Übertragung an Server der SenASGIVA oder Dritter statt.
+            Es findet keine Übertragung ihrer Daten an Dritte statt.
             Beim Schließen oder Aktualisieren der Seite werden alle Eingaben verworfen.</p>
         </div>
         <div>
@@ -1278,7 +1275,7 @@
             Berufsausbildungssicherungsabgabe sind vorläufig. Eine verbindliche
             Festsetzung der Abgabe sowie der prozentualen Höhe erfolgt durch die
             Berliner Ausbildungskasse bzw. per Rechtsverordnung des Senats.
-            Berechnungsgrundlage: AusbFFG BE, GVBl 2026, S. 164.</p>
+          </p>
         </div>
       </section>
 
@@ -1288,12 +1285,6 @@
   <!-- ── FOOTER ── -->
   <footer class="site-footer" role="contentinfo">
     <div class="site-footer__inner">
-      <div>
-        <span class="site-footer__brand">Land Berlin</span> ·
-        Ausbildungsplatzumlage-Rechner · v1.1
-      </div>
-      <div>Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung</div>
-    </div>
   </footer>
 
   <script>
@@ -1504,10 +1495,6 @@
 
       doc.setFillColor(227, 0, 15);
       doc.rect(20, y - 6, 6, 6, 'F');
-      doc.setFont('helvetica', 'normal');
-      doc.setFontSize(9);
-      doc.setTextColor(118, 118, 118);
-      doc.text('LAND BERLIN · SENASGIVA', 30, y - 1.5);
       y += 6;
 
       doc.setFont('helvetica', 'bold');
@@ -1622,7 +1609,7 @@
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(8);
       doc.setTextColor(118, 118, 118);
-      const hinweis = 'Das Tool dient ausschließlich der Orientierung. Die Angaben zur Berufsausbildungssicherungsabgabe sind vorläufig. Eine verbindliche Festsetzung erfolgt durch die Berliner Ausbildungskasse bzw. per Rechtsverordnung des Senats. Berechnungsgrundlage: AusbFFG BE, GVBl 2026, S. 164.';
+      const hinweis = 'Das Tool dient ausschließlich der Orientierung. Die Angaben zur Berufsausbildungssicherungsabgabe sind vorläufig. Eine verbindliche Festsetzung erfolgt durch die Berliner Ausbildungskasse bzw. per Rechtsverordnung des Senats.';
       doc.text(doc.splitTextToSize(hinweis, pw - 40), 20, y);
 
       const filename = data.company
