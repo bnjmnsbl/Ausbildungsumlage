@@ -977,8 +977,7 @@
 
           <div class="info-box" role="note">
             <i class="info-box__icon" aria-hidden="true">ℹ</i>
-            <span>Erfassen Sie ausschließlich <strong>sozialversicherungspflichtig Beschäftigte</strong> zum Stichtag
-              31.12. des Vorjahres. Minijobs, freie Mitarbeitende, Werk- und Honorarverträge zählen
+            <span>Erfassen Sie ausschließlich <strong>sozialversicherungspflichtig Beschäftigte</strong>. Minijobs, freie Mitarbeitende, Werk- und Honorarverträge zählen
               <strong>nicht</strong>.</span>
           </div>
 
@@ -999,7 +998,7 @@
                 <span class="factor-badge">Faktor 1,0</span>
               </label>
               <div class="field__hint">
-                Regelmäßige Wochenarbeitszeit von <strong>mehr als 30 Stunden</strong>.
+                Regelmäßige Wochenarbeitszeit von <strong>mehr als 30 Stunden</strong>. Pro Unternehmen wird immer genau ein Inhaber als eine Vollzeitkraft berücksichtigt.
                 Inhaber:innen und persönlich haftende Gesellschafter:innen zählen als je 1 Vollzeitkraft.
               </div>
               <input class="field__input" type="number" id="vollzeit" name="vollzeit" min="0" step="1"
@@ -1011,13 +1010,13 @@
                   <strong>Mitzählen:</strong>
                   <ul>
                     <li class="yes">Festangestellte mit mehr als 30 Wochenstunden (befristet oder unbefristet)</li>
-                    <li class="yes">Inhaber:in oder persönlich haftende:r Gesellschafter:in (zählt als 1 svB)</li>
+                    <li class="yes">Inhaber:in oder persönlich haftende:r Gesellschafter:in (exakt 1, soweit nicht selbst svB)</li>
                     <li class="yes">Mitarbeitende in Eltern-, Krankheits- oder Bildungszeit (Beschäftigungsverhältnis
                       besteht fort)</li>
+                    <li class="yes">Auszubildende (gem. <a href="https://www.bibb.de/de/214719.php">Definition des BiBB</a>)</li>
                   </ul>
                   <strong>Nicht mitzählen:</strong>
                   <ul>
-                    <li class="no">Auszubildende – werden separat erfasst (Schritt 03)</li>
                     <li class="no">Geringfügig Beschäftigte (Minijobs) – nicht sozialversicherungspflichtig</li>
                     <li class="no">Freie Mitarbeitende, Werkverträge, Honorarkräfte</li>
                     <li class="no">Praktikant:innen außerhalb eines Ausbildungsverhältnisses</li>
@@ -1025,7 +1024,6 @@
                   <strong>Grenzfälle:</strong>
                   <ul>
                     <li class="note">Werkstudent:innen: nur erfassen, wenn sozialversicherungspflichtig beschäftigt</li>
-                    <li class="note">GmbH-Gesellschafter:innen ohne SV-Pflicht: zählen wie Inhaber:in als 1 svB</li>
                   </ul>
                 </div>
               </details>
@@ -1123,16 +1121,18 @@
                   <ul>
                     <li class="yes">Reguläre Bruttolöhne und -gehälter aller sozialversicherungspflichtig Beschäftigten
                     </li>
-                    <li class="yes">Sonderzahlungen wie Weihnachtsgeld, Urlaubsgeld, Boni, Tantiemen</li>
+                    <li class="yes">Ausbildungsvergütungen</li>
+                    <li class="yes">Besondere Entlohnungen wie Überstunden-, Überschicht- und Sonntagsvergütungen</li>
                     <li class="yes">Sachbezüge (z. B. Dienstwagen, Verpflegung), soweit lohnsteuerpflichtig</li>
-                    <li class="yes">Geleistete Überstundenvergütungen</li>
+                    <li class="yes">Laufende Beiträge und Zuwendungen zur Altersvorsorge (z.B. an Pensionsfonds, Pensionskassen oder für Direktversicherungen im Rahmen der betrieblichen Altersversorgung)</li>
+                    <li class="yes">Lohnzahlungen an Mini- und Midijobber:innen</li>
                   </ul>
                   <strong>Nicht mitrechnen:</strong>
                   <ul>
-                    <li class="no">Ausbildungsvergütungen – Auszubildende sind selbst Gegenstand der Förderung</li>
+                    <li class="no">13. und 14. Monatseinkommen</li>
+                    <li class="no">Sonderzahlungen wie Weihnachtsgeld, Urlaubsgeld, Boni, Tantiemen</li>
                     <li class="no">Lohnersatzleistungen (Krankengeld, Mutterschaftsgeld u. a.)</li>
                     <li class="no">Steuerfreie Aufwandsentschädigungen, Reisekostenerstattungen</li>
-                    <li class="no">Lohnzahlungen an Minijobber:innen</li>
                   </ul>
                   <strong>Hinweis:</strong>
                   <ul>
@@ -1177,10 +1177,6 @@
                     <li class="no">Vollschulische Ausbildungen außerhalb BBiG/HwO (z. B. Sozial-/Erziehungsberufe)</li>
                     <li class="no">Umschüler:innen außerhalb eines BBiG-Vertrags</li>
                     <li class="no">Beendete oder aufgelöste Ausbildungsverhältnisse zum Stichtag</li>
-                  </ul>
-                  <strong>Hinweis:</strong>
-                  <ul>
-                    <li class="note">Stichtag ist der 31.&thinsp;12. des Vorjahres.</li>
                   </ul>
                 </div>
               </details>
