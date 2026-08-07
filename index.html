@@ -930,19 +930,18 @@
         <div class="precheck">
           <h2 class="precheck__title" id="precheck-title">Bevor Sie anfangen: Sind Sie überhaupt betroffen?</h2>
           <p class="precheck__intro">
-            Das Gesetz erfasst nicht alle Arbeitgeber:innen in Berlin. Wenn einer der folgenden
-            Punkte auf Ihr Unternehmen <em>nicht</em> zutrifft, sind Sie voraussichtlich von der
+            Die Ausbildungsplatzumlage kommt, aber nicht alle Arbeitgeber werden am Ende tatsächlich betroffen sein. Wenn einer der folgenden
+            Punkte auf Ihr Unternehmen zutrifft, sind Sie voraussichtlich von der
             Abgabepflicht <strong>ausgenommen</strong>.
           </p>
           <ul class="precheck__list" role="list">
             <li class="precheck__item">
               <span class="precheck__check" aria-hidden="true">✓</span>
-              <span><strong>Sitz oder Tätigkeit im Land Berlin.</strong> Das Gesetz gilt für Arbeitgebende mit Tätigkeit
-                in Berlin.</span>
+              <span><strong>Sitz oder Tätigkeit <em>nicht</em> im Land Berlin.</strong> Das Gesetz gilt für Arbeitgeber mit im Land Berlin ansässigen Unternehmen, Betrieben, Betriebsteilen und Betriebsstätten.</span>
             </li>
             <li class="precheck__item">
               <span class="precheck__check" aria-hidden="true">✓</span>
-              <span><strong>Keine Branche mit eigenem Umlagesystem.</strong> Bau, Schornsteinfegerwesen und Pflege sind
+              <span><strong>Branche mit eigenem Umlagesystem.</strong> Bau, Schornsteinfegerwesen und Pflege sind
                 ausgenommen — dort bestehen bereits tarifvertragliche oder gesetzliche Umlagen (z.&thinsp;B.
                 SOKA-Bau).</span>
             </li>
@@ -954,7 +953,7 @@
             </li>
             <li class="precheck__item">
               <span class="precheck__check" aria-hidden="true">✓</span>
-              <span><strong>Sie bilden nicht ausschließlich vollschulisch aus.</strong> Ausbildungen außerhalb von
+              <span><strong>Sie bilden ausschließlich oder weit überwiegend vollschulisch aus.</strong> Ausbildungen außerhalb von
                 BBiG/HwO (etwa rein schulische Sozial- oder Erziehungsberufe) werden vom Gesetz nicht erfasst.</span>
             </li>
           </ul>
@@ -972,7 +971,7 @@
         <!-- SCHRITT 01: BESCHÄFTIGUNGSDATEN -->
         <div class="form-section">
           <div class="section-head">
-            <h2 class="section-head__title">1. Beschäftigungsdaten</h2>
+            <h2 class="section-head__title">1. Beschäftigungsdaten zum 31.12. des Vorjahres</h2>
           </div>
 
           <div class="info-box" role="note">
@@ -982,15 +981,6 @@
           </div>
 
           <div class="form-grid">
-
-            <div class="field f--full">
-              <label class="field__label" for="company">
-                Unternehmensname
-                <span class="field__optional">(optional, erscheint nur im PDF)</span>
-              </label>
-              <input class="field__input" type="text" id="company" name="company" autocomplete="organization"
-                placeholder="z. B. Muster GmbH">
-            </div>
 
             <div class="field f--full">
               <label class="field__label" for="vollzeit">
@@ -1070,14 +1060,14 @@
                   <strong>Maßgeblich ist die vertraglich vereinbarte regelmäßige Wochenarbeitszeit.</strong>
                   <ul>
                     <li class="note">Schwankungen durch Stundenkonten oder Mehrarbeit ändern die Zuordnung nicht.</li>
-                    <li class="note">Eine Person mit 20-Stunden-Vertrag fällt in „über 10 bis 20 Std." — nicht in „bis
-                      10 Std."</li>
+                    <li class="note">Eine Person mit 10-Stunden-Vertrag fällt in "bis 10 Std."</li>
+                    <li class="note">Eine Person mit 20-Stunden-Vertrag fällt in „über 10 bis 20 Std." — nicht in „über 20-30 Std."</li>
                     <li class="note">Eine Person mit 30-Stunden-Vertrag fällt in „über 20 bis 30 Std." — nicht in
                       „Vollzeit"</li>
                   </ul>
                   <strong>Keine Minijobs:</strong>
                   <ul>
-                    <li class="no">Geringfügig Beschäftigte (520-€-Jobs) sind nicht sozialversicherungspflichtig und
+                    <li class="no">Geringfügig Beschäftigte sind nicht sozialversicherungspflichtig und
                       werden in keiner Teilzeit-Kategorie erfasst.</li>
                   </ul>
                 </div>
@@ -1153,7 +1143,7 @@
 
           <div class="form-grid">
             <div class="field f--full">
-              <label class="field__label" for="azubis">Anzahl Auszubildende zum Stichtag</label>
+              <label class="field__label" for="azubis">Anzahl Auszubildende zum 31.12. des Vorjahres</label>
               <div class="field__hint">
                 Personen in einem aktiven betrieblichen Ausbildungsverhältnis nach BBiG oder HwO,
                 über alle Ausbildungsjahre hinweg.
@@ -1224,16 +1214,16 @@
             <div class="fee-band" id="fee-band">
               <div class="fee-band__label">Voraussichtlicher Abgabebetrag</div>
               <div class="fee-band__row">
-                <span class="fee-band__key">Minimum (<span id="fb-min-pct">0,15</span>&thinsp;%)</span>
+                <span class="fee-band__key">Minimum (<span id="fb-min-pct">0,11</span>&thinsp;%)</span>
                 <span class="fee-band__val" id="fb-min">—</span>
               </div>
               <div class="fee-band__row">
-                <span class="fee-band__key">Maximum (<span id="fb-max-pct">0,20</span>&thinsp;%)</span>
+                <span class="fee-band__key">Maximum (<span id="fb-max-pct">0,19</span>&thinsp;%)</span>
                 <span class="fee-band__val" id="fb-max">—</span>
               </div>
               <p class="fee-band__note">
-                Die endgültigen Prozentsätze werden jährlich per Rechtsverordnung des Senats festgelegt.
-                Die hier angegebenen Werte basieren auf vorläufigen Annahmen.
+                Der endgültige Prozentsatz wird jährlich per Rechtsverordnung des Senats festgelegt.
+                Die hier angegebenen Werte basieren auf vorläufigen Schätzungen.
               </p>
             </div>
           </div>
@@ -1287,8 +1277,8 @@
     const CONFIG = {
       vzaeSchwelle: 10,
       mindestquoteProzent: 4.6,
-      abgabesatzMinProzent: 0.15,
-      abgabesatzMaxProzent: 0.20,
+      abgabesatzMinProzent: 0.11,
+      abgabesatzMaxProzent: 0.19,
       faktoren: { vollzeit: 1.0, tz30: 0.75, tz20: 0.5, tz10: 0.25 }
     };
 
@@ -1299,7 +1289,6 @@
 
     function validateField(input) {
       const val = input.value.trim();
-      if (input.id === 'company') return true;
       if (val === '') { input.setAttribute('aria-invalid', 'true'); return false; }
       const num = Number(val);
       if (!Number.isFinite(num) || num < 0) { input.setAttribute('aria-invalid', 'true'); return false; }
@@ -1454,7 +1443,6 @@
         return;
       }
       const data = {
-        company: document.getElementById('company').value.trim(),
         vollzeit: Number(document.getElementById('vollzeit').value),
         tz30: Number(document.getElementById('tz30').value),
         tz20: Number(document.getElementById('tz20').value),
@@ -1500,14 +1488,6 @@
       doc.setTextColor(74, 74, 74);
       doc.text(`Berechnet am ${fmtDate(new Date())} · Stichtag: 31.12.${new Date().getFullYear() - 1}`, 20, y);
       y += 10;
-
-      if (data.company) {
-        doc.setFont('helvetica', 'bold');
-        doc.setFontSize(11);
-        doc.setTextColor(26, 26, 26);
-        doc.text(`Unternehmen: ${data.company}`, 20, y);
-        y += 8;
-      }
 
       doc.setDrawColor(216, 214, 207);
       doc.line(20, y, pw - 20, y);
@@ -1604,9 +1584,7 @@
       const hinweis = 'Das Tool dient ausschließlich der Orientierung. Die Angaben zur Berufsausbildungssicherungsabgabe sind vorläufig. Eine verbindliche Festsetzung erfolgt durch die Berliner Ausbildungskasse bzw. per Rechtsverordnung des Senats.';
       doc.text(doc.splitTextToSize(hinweis, pw - 40), 20, y);
 
-      const filename = data.company
-        ? `Ausbildungsumlage_${data.company.replace(/[^a-zA-Z0-9_-]/g, '_')}_${new Date().toISOString().slice(0, 10)}.pdf`
-        : `Ausbildungsumlage_${new Date().toISOString().slice(0, 10)}.pdf`;
+     + const filename = `Ausbildungsumlage_${new Date().toISOString().slice(0, 10)}.pdf`;
       doc.save(filename);
     });
 
