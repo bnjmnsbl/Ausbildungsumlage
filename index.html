@@ -1584,7 +1584,7 @@
       const hinweis = 'Das Tool dient ausschließlich der Orientierung. Die Angaben zur Berufsausbildungssicherungsabgabe sind vorläufig. Eine verbindliche Festsetzung erfolgt durch die Berliner Ausbildungskasse bzw. per Rechtsverordnung des Senats.';
       doc.text(doc.splitTextToSize(hinweis, pw - 40), 20, y);
 
-     + const filename = `Ausbildungsumlage_${new Date().toISOString().slice(0, 10)}.pdf`;
+      const filename = `Ausbildungsumlage_${new Date().toISOString().slice(0, 10)}.pdf`;
       doc.save(filename);
     });
 
